@@ -12,3 +12,7 @@ Unified intel scanner for Hermes/Evelyn.
 ```bash
 python scripts/scan.py <source>
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
